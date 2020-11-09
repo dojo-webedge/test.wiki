@@ -5,7 +5,9 @@ Welcome to the test wiki!
 ここには目次について記述してください。
 
 現在は下記のものを記載しています。
-# ・gitの導入方法(Git Bashになります。)
+
+
+・gitの導入方法(Git Bashになります。)
 
 
 
